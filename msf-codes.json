@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 19:32:55 UTC",
+  "last_updated": "2027-01-01 05:33:25 UTC",
   "total_active": 20,
   "total_rare": 16,
   "codes": [
@@ -9,88 +9,7 @@
       "status": "Rare / Exclusive",
       "badge": "rare",
       "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 125
-    },
-    {
-      "code": "ACCOUNTS",
-      "reward": "Content Creator Exclusive Reward",
-      "status": "Rare / Exclusive",
-      "badge": "rare",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 125
-    },
-    {
-      "code": "COUNTCHAMPSEPT",
-      "reward": "Content Creator Exclusive Reward",
-      "status": "Rare / Exclusive",
-      "badge": "rare",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 125
-    },
-    {
-      "code": "CCENVOY",
-      "reward": "Content Creator Exclusive Reward",
-      "status": "Rare / Exclusive",
-      "badge": "rare",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 125
-    },
-    {
-      "code": "5CCHALLENGE",
-      "reward": "Content Creator Exclusive Reward",
-      "status": "Rare / Exclusive",
-      "badge": "rare",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 125
-    },
-    {
-      "code": "CHALLENGE6CC",
-      "reward": "Content Creator Exclusive Reward",
-      "status": "Rare / Exclusive",
-      "badge": "rare",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 125
-    },
-    {
-      "code": "ENVOYHOLIDAZE",
-      "reward": "Content Creator Exclusive Reward",
-      "status": "Rare / Exclusive",
-      "badge": "rare",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 125
-    },
-    {
-      "code": "ACCEPT",
-      "reward": "Content Creator Exclusive Reward",
-      "status": "Rare / Exclusive",
-      "badge": "rare",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 125
-    },
-    {
-      "code": "CHAMPIONSRISING",
-      "reward": "Content Creator Exclusive Reward",
-      "status": "Rare / Exclusive",
-      "badge": "rare",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 125
-    },
-    {
-      "code": "ANEWCCCHAMPION",
-      "reward": "Content Creator Exclusive Reward",
-      "status": "Rare / Exclusive",
-      "badge": "rare",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
+      "date": "Synced: Jan 2027",
       "score": 125
     },
     {
@@ -99,43 +18,43 @@
       "status": "Rare / Exclusive",
       "badge": "rare",
       "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
+      "date": "Synced: Jan 2027",
       "score": 125
     },
     {
-      "code": "HAPPY7CCMSF",
+      "code": "CHALLENGE6CC",
       "reward": "Content Creator Exclusive Reward",
       "status": "Rare / Exclusive",
       "badge": "rare",
       "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
+      "date": "Synced: Jan 2027",
       "score": 125
     },
     {
-      "code": "OCCASIONS",
+      "code": "ACCOUNTS",
       "reward": "Content Creator Exclusive Reward",
       "status": "Rare / Exclusive",
       "badge": "rare",
       "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
+      "date": "Synced: Jan 2027",
       "score": 125
     },
     {
-      "code": "1STCOUNTCHAMPS",
+      "code": "CCENVOY",
       "reward": "Content Creator Exclusive Reward",
       "status": "Rare / Exclusive",
       "badge": "rare",
       "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
+      "date": "Synced: Jan 2027",
       "score": 125
     },
     {
-      "code": "7KCHAMPS",
+      "code": "COUNTCHAMPSEPT",
       "reward": "Content Creator Exclusive Reward",
       "status": "Rare / Exclusive",
       "badge": "rare",
       "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
+      "date": "Synced: Jan 2027",
       "score": 125
     },
     {
@@ -144,7 +63,88 @@
       "status": "Rare / Exclusive",
       "badge": "rare",
       "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
+      "date": "Synced: Jan 2027",
+      "score": 125
+    },
+    {
+      "code": "1STCOUNTCHAMPS",
+      "reward": "Content Creator Exclusive Reward",
+      "status": "Rare / Exclusive",
+      "badge": "rare",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 125
+    },
+    {
+      "code": "CHAMPIONSRISING",
+      "reward": "Content Creator Exclusive Reward",
+      "status": "Rare / Exclusive",
+      "badge": "rare",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 125
+    },
+    {
+      "code": "5CCHALLENGE",
+      "reward": "Content Creator Exclusive Reward",
+      "status": "Rare / Exclusive",
+      "badge": "rare",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 125
+    },
+    {
+      "code": "HAPPY7CCMSF",
+      "reward": "Content Creator Exclusive Reward",
+      "status": "Rare / Exclusive",
+      "badge": "rare",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 125
+    },
+    {
+      "code": "ACCEPT",
+      "reward": "Content Creator Exclusive Reward",
+      "status": "Rare / Exclusive",
+      "badge": "rare",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 125
+    },
+    {
+      "code": "ANEWCCCHAMPION",
+      "reward": "Content Creator Exclusive Reward",
+      "status": "Rare / Exclusive",
+      "badge": "rare",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 125
+    },
+    {
+      "code": "ENVOYHOLIDAZE",
+      "reward": "Content Creator Exclusive Reward",
+      "status": "Rare / Exclusive",
+      "badge": "rare",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 125
+    },
+    {
+      "code": "7KCHAMPS",
+      "reward": "Content Creator Exclusive Reward",
+      "status": "Rare / Exclusive",
+      "badge": "rare",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 125
+    },
+    {
+      "code": "OCCASIONS",
+      "reward": "Content Creator Exclusive Reward",
+      "status": "Rare / Exclusive",
+      "badge": "rare",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
       "score": 125
     },
     {
@@ -153,70 +153,7 @@
       "status": "Active",
       "badge": "active",
       "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 75
-    },
-    {
-      "code": "CHAPTER3BOOST",
-      "reward": "Verified Community Reward Drop",
-      "status": "Active",
-      "badge": "active",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 75
-    },
-    {
-      "code": "HAPPY5C32",
-      "reward": "Verified Community Reward Drop",
-      "status": "Active",
-      "badge": "active",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 75
-    },
-    {
-      "code": "6TD2FV",
-      "reward": "Verified Community Reward Drop",
-      "status": "Active",
-      "badge": "active",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 75
-    },
-    {
-      "code": "MSFDADSDAY",
-      "reward": "Verified Community Reward Drop",
-      "status": "Active",
-      "badge": "active",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 75
-    },
-    {
-      "code": "COUNTTO7K",
-      "reward": "Verified Community Reward Drop",
-      "status": "Active",
-      "badge": "active",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 75
-    },
-    {
-      "code": "THUNDER5CWIN",
-      "reward": "Verified Community Reward Drop",
-      "status": "Active",
-      "badge": "active",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 75
-    },
-    {
-      "code": "MSFMEMORIES",
-      "reward": "Verified Community Reward Drop",
-      "status": "Active",
-      "badge": "active",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
+      "date": "Synced: Jan 2027",
       "score": 75
     },
     {
@@ -225,88 +162,7 @@
       "status": "Active",
       "badge": "active",
       "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 75
-    },
-    {
-      "code": "MSFLIVE",
-      "reward": "Verified Community Reward Drop",
-      "status": "Active",
-      "badge": "active",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 75
-    },
-    {
-      "code": "CHAPTER2ISHERE",
-      "reward": "Verified Community Reward Drop",
-      "status": "Active",
-      "badge": "active",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 75
-    },
-    {
-      "code": "MSF7YEARSSTRONG",
-      "reward": "Verified Community Reward Drop",
-      "status": "Active",
-      "badge": "active",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 75
-    },
-    {
-      "code": "FIRST5C2025",
-      "reward": "Verified Community Reward Drop",
-      "status": "Active",
-      "badge": "active",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 75
-    },
-    {
-      "code": "FANSTASTIC7K",
-      "reward": "Verified Community Reward Drop",
-      "status": "Active",
-      "badge": "active",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 75
-    },
-    {
-      "code": "LETSGO5C",
-      "reward": "Verified Community Reward Drop",
-      "status": "Active",
-      "badge": "active",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 75
-    },
-    {
-      "code": "MSFPRIDE2025",
-      "reward": "Verified Community Reward Drop",
-      "status": "Active",
-      "badge": "active",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 75
-    },
-    {
-      "code": "3KXPBOOST",
-      "reward": "Verified Community Reward Drop",
-      "status": "Active",
-      "badge": "active",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
-      "score": 75
-    },
-    {
-      "code": "MSFVISION2026",
-      "reward": "Verified Community Reward Drop",
-      "status": "Active",
-      "badge": "active",
-      "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
+      "date": "Synced: Jan 2027",
       "score": 75
     },
     {
@@ -315,7 +171,133 @@
       "status": "Active",
       "badge": "active",
       "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
+      "date": "Synced: Jan 2027",
+      "score": 75
+    },
+    {
+      "code": "6TD2FV",
+      "reward": "Verified Community Reward Drop",
+      "status": "Active",
+      "badge": "active",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 75
+    },
+    {
+      "code": "MSF7YEARSSTRONG",
+      "reward": "Verified Community Reward Drop",
+      "status": "Active",
+      "badge": "active",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 75
+    },
+    {
+      "code": "CHAPTER3BOOST",
+      "reward": "Verified Community Reward Drop",
+      "status": "Active",
+      "badge": "active",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 75
+    },
+    {
+      "code": "MSFMEMORIES",
+      "reward": "Verified Community Reward Drop",
+      "status": "Active",
+      "badge": "active",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 75
+    },
+    {
+      "code": "THUNDER5CWIN",
+      "reward": "Verified Community Reward Drop",
+      "status": "Active",
+      "badge": "active",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 75
+    },
+    {
+      "code": "MSFVISION2026",
+      "reward": "Verified Community Reward Drop",
+      "status": "Active",
+      "badge": "active",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 75
+    },
+    {
+      "code": "COUNTTO7K",
+      "reward": "Verified Community Reward Drop",
+      "status": "Active",
+      "badge": "active",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 75
+    },
+    {
+      "code": "CHAPTER2ISHERE",
+      "reward": "Verified Community Reward Drop",
+      "status": "Active",
+      "badge": "active",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 75
+    },
+    {
+      "code": "MSFPRIDE2025",
+      "reward": "Verified Community Reward Drop",
+      "status": "Active",
+      "badge": "active",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 75
+    },
+    {
+      "code": "3KXPBOOST",
+      "reward": "Verified Community Reward Drop",
+      "status": "Active",
+      "badge": "active",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 75
+    },
+    {
+      "code": "MSFDADSDAY",
+      "reward": "Verified Community Reward Drop",
+      "status": "Active",
+      "badge": "active",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 75
+    },
+    {
+      "code": "MSFLIVE",
+      "reward": "Verified Community Reward Drop",
+      "status": "Active",
+      "badge": "active",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 75
+    },
+    {
+      "code": "FANSTASTIC7K",
+      "reward": "Verified Community Reward Drop",
+      "status": "Active",
+      "badge": "active",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 75
+    },
+    {
+      "code": "LETSGO5C",
+      "reward": "Verified Community Reward Drop",
+      "status": "Active",
+      "badge": "active",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
       "score": 75
     },
     {
@@ -324,7 +306,25 @@
       "status": "Active",
       "badge": "active",
       "source": "Live Community Scraper",
-      "date": "Synced: Dec 2026",
+      "date": "Synced: Jan 2027",
+      "score": 75
+    },
+    {
+      "code": "FIRST5C2025",
+      "reward": "Verified Community Reward Drop",
+      "status": "Active",
+      "badge": "active",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
+      "score": 75
+    },
+    {
+      "code": "HAPPY5C32",
+      "reward": "Verified Community Reward Drop",
+      "status": "Active",
+      "badge": "active",
+      "source": "Live Community Scraper",
+      "date": "Synced: Jan 2027",
       "score": 75
     }
   ]
